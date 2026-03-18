@@ -43,6 +43,6 @@ docker-compose -f docker-compose.prod.yaml --env-file .env.prod up --build
 # Notas
 Heroku redeply sin cambios:
 ```
-git commit --allow-empty -m "Tigger Heroku deply"
+git commit --allow-empty -m "Tigger Heroku deploy"
 git push heroku <master|main>
 ```
